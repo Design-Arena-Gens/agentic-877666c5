@@ -1,0 +1,89 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  background: linear-gradient(180deg, #f7faff, #fff);
+  color: #14213d;
+}
+.container {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+.title {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 6px;
+}
+.subtitle {
+  color: #51607a;
+  margin: 0;
+}
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 12px;
+}
+.badge {
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #e9efff;
+  color: #1b3fb8;
+}
+.progress {
+  height: 8px;
+  background: #e6edf7;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #ffce4a, #ffd166);
+  width: 0%;
+  transition: width 0.2s linear;
+}
+.controls {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 20px;
+}
+.button {
+  appearance: none;
+  border: none;
+  background: #1b3fb8;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.button.secondary {
+  background: #d1d9ec;
+  color: #1b3fb8;
+}
+.story-box {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 20px rgba(20, 33, 61, 0.05);
+  min-height: 220px;
+}
+.story-text {
+  font-size: 18px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+.footer {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #6b7a99;
+}
+.icon-row { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; }
+.icon { font-size: 22px; }
